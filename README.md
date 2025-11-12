@@ -1,4 +1,4 @@
-# 🎮 GameZone Solution
+# 🎮 GameZone 
 
 ## 📘 Overview
 **GameZone** is a full ASP.NET Core MVC project for managing games, categories, and favorites with user authentication (Identity).  
@@ -147,7 +147,7 @@ Static resources such as CSS, JS, and images.
 
 ### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/Eslammousa/GameZoneSolution.git
+git clone https://github.com/Eslammousa/GameZone.git
 ```
 
 ### 2️⃣ Update Database
