@@ -1,0 +1,172 @@
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery\dist\jquery.slim.min.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery\dist\jquery.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation\LICENSE.md
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation\dist\additional-methods.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap-icons\font\bootstrap-icons.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\css\bootstrap.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\js\site.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery\dist\jquery.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap-icons\font\bootstrap-icons.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap-icons\font\bootstrap-icons.json
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery\dist\jquery.slim.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery\dist\jquery.min.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\favicon.ico
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery\LICENSE.txt
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\jquery\dist\jquery.slim.js
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.UI\wwwroot\css\site.css
+wwwroot\assets\images\games\03a841fb-b442-416f-967e-6d176dcd6d35.jpg
+wwwroot\assets\images\games\12661d3f-1bbb-4fb4-9372-4c24346fe8e1.png
+wwwroot\assets\images\games\1a46a202-b3a5-49d0-bbe4-bcc8c78ca3fb.jpg
+wwwroot\assets\images\games\1ccf4357-0044-4e42-bbdc-1202ac854b5d.jpg
+wwwroot\assets\images\games\1f263b84-a58b-4594-8abd-994a33825ff3.jpg
+wwwroot\assets\images\games\244b6113-6a42-4567-90f5-13062971b33a.jpg
+wwwroot\assets\images\games\27f169db-24cb-4836-adfc-0aa76356ed17.jpg
+wwwroot\assets\images\games\33e889bf-a6d4-4723-8dfb-470fcb665e9b.jpg
+wwwroot\assets\images\games\3e800648-3beb-4b52-af10-cb64e81f2ad9.jpg
+wwwroot\assets\images\games\481138dc-99ef-4ea9-b245-cb674ae975a3.jpg
+wwwroot\assets\images\games\48ebdfed-9775-4f55-a9ab-104b60b22f8c.jpg
+wwwroot\assets\images\games\49b57a83-594a-4911-a3a6-05b974a344b7.jpg
+wwwroot\assets\images\games\67c5d021-852e-4b1b-ab67-a5231e0406c7.png
+wwwroot\assets\images\games\719dd0ed-d79f-4083-b84b-23f65e42df09.jpg
+wwwroot\assets\images\games\74593d4e-800c-4847-86ae-898a4893d0e5.jpg
+wwwroot\assets\images\games\86fcbb9b-d2ed-41c7-996f-e1500d03ad71.jpg
+wwwroot\assets\images\games\8f131802-a965-4321-ba4e-1efc6ce90fcf.png
+wwwroot\assets\images\games\93e02965-140b-4d77-90fa-87b8e94a486b.jpg
+wwwroot\assets\images\games\961a924c-e89f-4e1c-a539-7dc0cf6790e7.jpg
+wwwroot\assets\images\games\a97d3a24-1944-40e7-b310-4fc195acea3a.jpg
+wwwroot\assets\images\games\b6c09aca-065f-4adc-900f-72322ff5ddc1.png
+wwwroot\assets\images\games\b9f28cee-7d3f-485f-a67f-c1c769ba754e.png
+wwwroot\assets\images\games\baf41a9e-1c43-417a-a523-f6e0b804a34a.jpg
+wwwroot\assets\images\games\be4fe77e-4f02-41cd-91b2-5ad3b17a69d9.jpg
+wwwroot\assets\images\games\c08c9223-5b65-43b7-bc51-b6aa1017c360.png
+wwwroot\assets\images\games\c1d74775-7457-474a-9c35-8f86df74e9cb.jpg
+wwwroot\assets\images\games\c370b188-18f4-4267-988d-517f81c24cf1.jpg
+wwwroot\assets\images\games\c80409d6-f763-4b7e-ac48-e29eb8dabf00.jpg
+wwwroot\assets\images\games\ccd430ee-ee06-4b66-ae5e-14a1a9971cc6.jpeg
+wwwroot\assets\images\games\d662eb08-7c70-4657-9895-294bfd8fbbfc.png
+wwwroot\assets\images\games\de970b62-3cb3-4dfe-8d42-05d9922e3a64.jpg
+wwwroot\assets\images\games\f35d134f-0590-4103-8039-38637542e1ee.jpg
+wwwroot\assets\images\games\f52c00a4-6bfc-479b-a01a-309d335133f7.jpeg
+wwwroot\assets\images\games\f5403d9e-6b36-4def-9948-52255542e719.jpeg
+wwwroot\assets\images\games\f62ed74c-76cb-4e20-8990-f6c3181c5c60.jpg
+wwwroot\assets\images\games\f73f2c89-d9d8-4e52-9b8d-2d0183083a07.jpg
+wwwroot\assets\images\games\fdaf8497-0b08-4e0e-ad95-2163cf385c60.png
+wwwroot\css\bootstrap.min.css
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\bootstrap-icons\font\bootstrap-icons.css
+wwwroot\lib\bootstrap-icons\font\bootstrap-icons.json
+wwwroot\lib\bootstrap-icons\font\bootstrap-icons.min.css
+wwwroot\lib\bootstrap-icons\font\fonts\bootstrap-icons.woff
+wwwroot\lib\bootstrap-icons\font\fonts\bootstrap-icons.woff2
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt

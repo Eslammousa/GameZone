@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Admin Home";
+    Layout = "~/Views/Shared/_Layout.cshtml"; // لو عندك Layout عام
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body text-center p-5">
+            <h2 class="text-primary fw-bold mb-4">Welcome to Admin Dashboard</h2>
+            <p class="text-muted mb-4">
+                Manage your application data and settings from here.
+            </p>
+
+            <div class="d-flex justify-content-center gap-3">
+                <a asp-controller="Home" asp-action="Index" asp-area=""
+                   class="btn btn-outline-primary btn-lg px-4">
+                    🎮 Manage Games
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

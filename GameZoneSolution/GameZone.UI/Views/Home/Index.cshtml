@@ -1,0 +1,226 @@
+﻿@model IEnumerable<GameResponse>
+
+@{
+    ViewData["Title"] = "All Games";
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #eef2ff, #f8fafc);
+        font-family: 'Segoe UI', sans-serif;
+        color: #1f2937;
+    }
+
+    .game-card {
+        border-radius: 20px;
+        overflow: hidden;
+        background-color: #ffffff;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+        transition: all 0.35s ease;
+        border: none;
+        position: relative;
+    }
+
+        .game-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+    .game-cover {
+        background-size: cover;
+        background-position: center;
+        height: 340px;
+        border-radius: 20px 20px 0 0;
+        position: relative;
+    }
+
+    .category-label {
+        position: absolute;
+        bottom: 1.1rem;
+        left: 1.1rem;
+        background: rgba(37, 99, 235, 0.9);
+        color: #fff;
+        font-weight: 600;
+        font-size: 1rem;
+        padding: 0.4rem 0.9rem;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+    .game-card:hover .category-label {
+        background: rgba(16, 185, 129, 0.9);
+    }
+
+    .card-footer {
+        background: #ffffff;
+        padding: 1.1rem 1.4rem;
+        border-top: 1px solid #f1f5f9;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+        .card-footer h5 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 0;
+        }
+
+    .device-icons i {
+        color: #64748b;
+        margin-left: 8px;
+        font-size: 1.3rem;
+        transition: all 0.3s ease;
+    }
+
+        .device-icons i:hover {
+            color: #2563eb;
+            transform: scale(1.2);
+        }
+
+    .alert-modern {
+        background: #ffffff;
+        border-radius: 16px;
+        border: 1px solid #e5e7eb;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        color: #334155;
+        font-size: 1.1rem;
+    }
+
+    /* ❤️ Favorite Button */
+    .favorite-btn {
+        position: absolute;
+        top: 12px;
+        right: 14px;
+        background: rgba(255, 255, 255, 0.9);
+        border: none;
+        border-radius: 50%;
+        width: 42px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        color: #dc2626;
+        transition: all 0.3s ease;
+        z-index: 10;
+    }
+
+        .favorite-btn:hover {
+            background: #fff;
+            transform: scale(1.1);
+            color: #ef4444;
+        }
+
+        .favorite-btn.active {
+            color: #ef4444;
+        }
+
+    @@media (max-width: 768px) {
+        .game-cover {
+            height: 260px;
+        }
+    }
+</style>
+
+<div class="container my-5">
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-modern text-center p-5 mt-5 shadow-sm">
+            <h4 class="fw-bold mb-3">
+                <i class="bi bi-emoji-frown text-warning"></i> No Games Found
+            </h4>
+            <p class="mb-0">There are no games available right now. Add one to get started!</p>
+        </div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var game in Model)
+            {
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+                    <div class="card game-card text-decoration-none position-relative">
+
+                        @* ❤️ Favorite Button *@
+                        @if (User.Identity?.IsAuthenticated ?? false)
+                        {
+                            <button class="favorite-btn"
+                                    data-gameid="@game.Id"
+                                    title="Add to Favorites">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        }
+
+                        <a asp-controller="Games" asp-action="Details" asp-route-id="@game.Id">
+                            <div class="game-cover"
+                                 style="background-image: url('@($"{FileSettings.ImagesPath}/{game.Cover}")');">
+                                <span class="category-label">@game.category?.Name</span>
+                            </div>
+                        </a>
+
+                        <div class="card-footer">
+                            <h5>@game.Name</h5>
+                            <div class="device-icons">
+                                @if (game.Devices != null && game.Devices.Any())
+                                {
+                                    @foreach (var gameDevice in game.Devices)
+                                    {
+                                        <i class="@gameDevice.Device.Icon" title="@gameDevice.Device.Name"></i>
+                                    }
+                                }
+                                else
+                                {
+                                    <small class="text-muted">No Devices</small>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).on('click', '.favorite-btn', function (e) {
+            e.preventDefault();
+            var btn = $(this);
+            var gameId = btn.data('gameid');
+
+            $.ajax({
+                url: '/Favorite/ToggleFavorite',
+                type: 'POST',
+                data: { gameId: gameId },
+                success: function (res) {
+                    if (res.isFavorite) {
+                        btn.addClass('active');
+                        btn.find('i').removeClass('bi-heart').addClass('bi-heart-fill');
+                    } else {
+                        btn.removeClass('active');
+                        btn.find('i').removeClass('bi-heart-fill').addClass('bi-heart');
+                    }
+                },
+                error: function () {
+                    alert("⚠️ Something went wrong. Please try again.");
+                }
+            });
+        });
+
+        // ✅ تحميل الحالة الصحيحة من السيرفر عند فتح الصفحة
+        $(document).ready(function () {
+            $.get('/Favorite/GetUserFavorites', function (favorites) {
+                favorites.forEach(function (favGameId) {
+                    var btn = $('.favorite-btn[data-gameid="' + favGameId + '"]');
+                    btn.addClass('active');
+                    btn.find('i').removeClass('bi-heart').addClass('bi-heart-fill');
+                });
+            });
+        });
+    </script>
+}
+
+}

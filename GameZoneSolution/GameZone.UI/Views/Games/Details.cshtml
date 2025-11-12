@@ -1,0 +1,161 @@
+﻿@model GameResponse
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="game-details-container py-5">
+
+    <div class="card border-0 shadow-lg rounded-4 overflow-hidden bg-white animate-card">
+        <div class="row g-0 align-items-stretch">
+
+            <div class="col-lg-5 col-md-6 position-relative">
+                <div class="game-cover" style="background-image: url('@($"{FileSettings.ImagesPath}/{Model.Cover}")');"></div>
+                <span class="category-tag">@Model.category?.Name</span>
+            </div>
+
+            <div class="col-lg-7 col-md-6">
+                <div class="card-body p-5 d-flex flex-column justify-content-between h-100">
+
+                    <div>
+                        <h1 class="fw-bold text-dark mb-3 display-5">
+                            <i class="bi bi-controller text-primary me-2"></i>@Model.Name
+                        </h1>
+
+                        <p class="fs-5 mt-3 lh-lg text-secondary fw-normal" style="white-space: pre-line;">
+                            @Model.Description
+                        </p>
+                    </div>
+
+                    <div class="mt-4 pt-4 border-top">
+                        <h5 class="fw-semibold text-dark mb-3 d-flex align-items-center">
+                            <i class="bi bi-pc-display text-success me-2 fs-4"></i>
+                            Available On
+                        </h5>
+
+                        <div class="d-flex flex-wrap align-items-center mt-3 gap-4">
+                            @if (Model.Devices != null && Model.Devices.Any())
+                            {
+                                @foreach (var gameDevice in Model.Devices)
+                                {
+                                    <div class="device-icon text-center">
+                                        <div class="icon-wrapper mb-2">
+                                            <i class="@gameDevice.Device.Icon fs-2 text-primary"></i>
+                                        </div>
+                                        <div class="text-muted small fw-semibold">@gameDevice.Device.Name</div>
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <span class="text-muted">No devices listed.</span>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <a asp-controller="Home" asp-action="Index"
+           class="btn-back-list">
+            <i class="bi bi-arrow-left-circle me-2"></i> Back to Games
+        </a>
+    </div>
+</div>
+
+<style>
+    body {
+        background: linear-gradient(135deg, #eef2ff, #f9fafc);
+        font-family: 'Inter', 'Segoe UI', sans-serif;
+    }
+
+    .game-details-container {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .card {
+        border-radius: 20px;
+        overflow: hidden;
+        background: #fff;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        transition: all 0.4s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+        }
+
+    .game-cover {
+        height: 100%;
+        min-height: 480px;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        filter: brightness(0.95);
+        transition: transform 0.6s ease;
+    }
+
+    .card:hover .game-cover {
+        transform: scale(1.05);
+    }
+
+    .category-tag {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        background: linear-gradient(90deg, #2563eb, #38bdf8);
+        color: #fff;
+        font-weight: 600;
+        padding: 8px 16px;
+        border-radius: 50px;
+        font-size: 0.95rem;
+        letter-spacing: 0.3px;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    }
+
+    .icon-wrapper {
+        width: 70px;
+        height: 70px;
+        background: #eef4ff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+    }
+
+        .icon-wrapper:hover {
+            background: linear-gradient(135deg, #2563eb, #60a5fa);
+            color: white;
+            transform: scale(1.15);
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.3);
+        }
+
+    .btn-back-list {
+        border: none;
+        padding: 12px 40px;
+        border-radius: 50px;
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        color: white;
+        font-weight: 600;
+        font-size: 1.1rem;
+        text-decoration: none;
+        box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+        transition: all 0.3s ease;
+    }
+
+        .btn-back-list:hover {
+            background: linear-gradient(135deg, #1d4ed8, #2563eb);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(37, 99, 235, 0.4);
+            color: #fff;
+        }
+
+
+    
+</style>

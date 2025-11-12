@@ -1,0 +1,12 @@
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\bin\Debug\net9.0\GameZone.Core.deps.json
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\bin\Debug\net9.0\GameZone.Core.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\bin\Debug\net9.0\GameZone.Core.pdb
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\GameZone.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\GameZone.Core.AssemblyInfoInputs.cache
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\GameZone.Core.AssemblyInfo.cs
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\GameZone.Core.csproj.CoreCompileInputs.cache
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\GameZone.Core.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\refint\GameZone.Core.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\GameZone.Core.pdb
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\ref\GameZone.Core.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Core\obj\Debug\net9.0\GameZone.Core.csproj.AssemblyReference.cache

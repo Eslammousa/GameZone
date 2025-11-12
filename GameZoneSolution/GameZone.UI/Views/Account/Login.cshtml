@@ -1,0 +1,170 @@
+﻿@model LoginDTO
+@{
+    ViewBag.Title = "Login";
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #eef2ff, #f8fafc);
+        font-family: 'Segoe UI', sans-serif;
+        min-height: 100vh;
+    }
+
+    .login-container {
+        max-width: 450px;
+        margin: 70px auto;
+        background: #ffffff;
+        border-radius: 20px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        padding: 45px 50px;
+        animation: fadeIn 0.6s ease-in-out;
+        border-top: 6px solid #2563eb;
+    }
+
+    @@keyframes fadeIn {
+        from
+
+    {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    }
+
+    h2 {
+        text-align: center;
+        color: #1e3a8a;
+        font-weight: 700;
+        margin-bottom: 10px;
+        font-size: 1.9rem;
+    }
+
+    .subtitle-highlight {
+        text-align: center;
+        background: #f1f5ff;
+        border-radius: 12px;
+        padding: 10px;
+        color: #475569;
+        font-size: 15px;
+        margin-bottom: 25px;
+        border: 1px solid #e2e8f0;
+    }
+
+        .subtitle-highlight a {
+            color: #2563eb;
+            font-weight: 600;
+            text-decoration: none;
+            margin-left: 5px;
+            transition: 0.3s;
+        }
+
+            .subtitle-highlight a:hover {
+                text-decoration: underline;
+            }
+
+    label {
+        color: #334155;
+        font-weight: 600;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    .form-input {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1px solid #cbd5e1;
+        background-color: #fff;
+        transition: border 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .form-input:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+            outline: none;
+        }
+
+    .text-red {
+        color: #dc2626;
+        font-size: 0.85rem;
+    }
+
+    .btn-submit {
+        width: 100%;
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 1rem;
+        margin-top: 10px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-submit:hover {
+            background: linear-gradient(135deg, #1d4ed8, #1e40af);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(29, 78, 216, 0.3);
+        }
+
+    .form-check-label {
+        color: #475569;
+        font-size: 0.9rem;
+    }
+
+    .form-check-input:checked {
+        background-color: #2563eb;
+        border-color: #2563eb;
+    }
+</style>
+
+<div class="login-container">
+    <h2><i class="bi bi-box-arrow-in-right text-primary me-2"></i> Welcome Back</h2>
+
+    <div class="subtitle-highlight">
+        Don’t have an account yet?
+        <a asp-action="Register" asp-controller="Account">Register here</a>
+    </div>
+
+    <form asp-controller="Account" asp-action="Login" method="post" asp-route-ReturnUrl="@Context.Request.Query["ReturnUrl"]" novalidate>
+        <div class="form-group mb-3">
+            <label asp-for="Email"></label>
+            <input asp-for="Email" class="form-input" placeholder="Enter your email" />
+            <span asp-validation-for="Email" class="text-red"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Password"></label>
+            <input asp-for="Password" type="password" class="form-input" placeholder="Enter your password" />
+            <span asp-validation-for="Password" class="text-red"></span>
+        </div>
+
+        <button type="submit" class="btn-submit">
+            <i class="bi bi-box-arrow-in-right me-2"></i> Login
+        </button>
+
+        <div asp-validation-summary="All" class="text-red mt-3"></div>
+
+        @if (ViewBag.Errors != null)
+        {
+            <ul class="text-red mt-2">
+                @foreach (string error in ViewBag.Errors)
+                {
+                    <li>@error</li>
+                }
+            </ul>
+        }
+    </form>
+</div>
+
+@section scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.4/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.12/jquery.validate.unobtrusive.min.js"></script>
+}

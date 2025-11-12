@@ -1,0 +1,187 @@
+﻿@model GameResponse
+@{
+    ViewData["Title"] = "Delete Game";
+}
+
+<style>
+    body {
+        background-color: #f5f7fb;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+        border: none;
+        border-radius: 18px;
+        box-shadow: 0 6px 25px rgba(0, 0, 0, 0.06);
+        overflow: hidden;
+    }
+
+    .card-header {
+        background: linear-gradient(135deg, #ef4444, #b91c1c);
+        color: #fff;
+        padding: 22px 30px;
+        border-bottom: none;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+        .card-header h5 {
+            margin: 0;
+            font-weight: 600;
+            font-size: 1.35rem;
+            letter-spacing: 0.3px;
+        }
+
+    .card-body {
+        padding: 2.5rem 3rem;
+    }
+
+    .form-label {
+        color: #1f2937;
+        font-weight: 600;
+    }
+
+    .form-control,
+    .form-select {
+        border-radius: 10px;
+        padding: 12px 16px;
+        border: 1px solid #e5e7eb;
+        background-color: #f9fafb;
+        font-size: 1rem;
+    }
+
+    .img-preview {
+        margin-top: 12px;
+        max-height: 180px;
+        border-radius: 12px;
+        display: block;
+        border: 1px solid #e5e7eb;
+        padding: 4px;
+        background-color: #fff;
+    }
+
+    .devices-box {
+        background-color: #f9fafb;
+        border-radius: 12px;
+        padding: 18px;
+        border: 1px solid #e5e7eb;
+    }
+
+    .badge-device {
+        display: inline-block;
+        padding: 6px 14px;
+        background-color: #3b82f6;
+        color: #fff;
+        border-radius: 10px;
+        font-size: 0.9rem;
+        margin-right: 6px;
+        margin-bottom: 6px;
+    }
+
+    .btn-danger {
+        border-radius: 10px;
+        padding: 12px 32px;
+        font-weight: 600;
+        background-color: #dc2626;
+        border: none;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+        color: #fff;
+    }
+
+        .btn-danger:hover {
+            background-color: #b91c1c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(239, 68, 68, 0.4);
+        }
+
+    .btn-secondary {
+        border-radius: 10px;
+        padding: 12px 32px;
+        font-weight: 600;
+        background-color: #6b7280;
+        border: none;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+        color: #fff;
+    }
+
+        .btn-secondary:hover {
+            background-color: #4b5563;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(107, 114, 128, 0.4);
+            color: #fff;
+        }
+</style>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-9">
+            <div class="card">
+                <div class="card-header">
+                    <i class="bi bi-trash3 fs-4"></i>
+                    <h5>Delete Game</h5>
+                </div>
+
+                <div class="card-body">
+                    <form asp-action="Delete" method="post">
+                        <input type="hidden" asp-for="Id" />
+
+                        <div class="mb-3">
+                            <h5 class="text-danger">⚠️ Are you sure you want to delete this game?</h5>
+                            <p class="text-muted">This action cannot be undone.</p>
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <label class="form-label">Game Name</label>
+                            <input asp-for="Name" class="form-control" readonly />
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <label class="form-label">Description</label>
+                            <textarea asp-for="Description" class="form-control" rows="3" readonly></textarea>
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <label class="form-label">Category</label>
+                            <input value="@Model.category.Name" class="form-control" readonly />
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <label class="form-label">Supported Devices</label>
+                            <div class="devices-box">
+                                @if (Model.Devices != null && Model.Devices.Any())
+                                {
+                                    foreach (var device in Model.Devices)
+                                    {
+                                        <span class="badge-device">@device.Device.Name</span>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="text-muted">No devices available.</span>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <label class="form-label">Cover Image</label>
+                            <img class="img-preview" src="@($"{FileSettings.ImagesPath}/{Model.Cover}")" alt="Game Cover" />
+                        </div>
+
+                        <div class="mt-5 d-flex justify-content-end gap-3">
+                            <a asp-action="Index" class="btn btn-secondary">
+                                <i class="bi bi-arrow-left-circle me-2"></i> Cancle
+                            </a>
+
+                            <button type="submit" class="btn btn-danger">
+                                <i class="bi bi-trash3 me-2"></i> Confirm Delete
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

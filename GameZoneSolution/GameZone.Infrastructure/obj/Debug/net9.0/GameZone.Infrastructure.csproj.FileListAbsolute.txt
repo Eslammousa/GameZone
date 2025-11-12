@@ -1,0 +1,17 @@
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\bin\Debug\net9.0\GameZone.Infrastructure.deps.json
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\bin\Debug\net9.0\GameZone.Infrastructure.runtimeconfig.json
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\bin\Debug\net9.0\GameZone.Infrastructure.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\bin\Debug\net9.0\GameZone.Infrastructure.pdb
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\bin\Debug\net9.0\GameZone.Core.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\bin\Debug\net9.0\GameZone.Core.pdb
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.csproj.AssemblyReference.cache
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.AssemblyInfoInputs.cache
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.AssemblyInfo.cs
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.E69D13F7.Up2Date
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\refint\GameZone.Infrastructure.dll
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.pdb
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\GameZone.Infrastructure.genruntimeconfig.cache
+D:\Project MVC\GameZone\GameZoneSolution\GameZone.Infrastructure\obj\Debug\net9.0\ref\GameZone.Infrastructure.dll
